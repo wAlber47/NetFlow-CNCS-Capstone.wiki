@@ -6,3 +6,8 @@ Best known for being the technology behind cryptocurrencies, Blockchain is a sys
 
 #### Topic #3: Ripple20
 This is a set of vulnerabilities found within the Treck TCP/IP stack. As seen in the Capstone Ideas document, we could research how these vulnerabilities could be leveraged within a cyber attack. 
+
+### Mason's Design Ideas
+[Idea 1](https://github.com/TrippCC/CCC-410/wiki/Idea-1)
+
+[Idea 2](https://github.com/TrippCC/CCC-410/wiki/Idea-2)
