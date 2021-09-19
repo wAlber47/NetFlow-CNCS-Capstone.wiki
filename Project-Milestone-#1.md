@@ -4,3 +4,5 @@ For the first steps in our project, we need to attempt to configure the basic ne
 * Configure VyOS Router (Edge Router)
 * Begin Generating NetFlow logs
 * Send NetFlow logs to ELK Stack
+
+[Link to Project Board](https://github.com/wAlber47/NetFlow-CNCS-Capstone/projects/1)
