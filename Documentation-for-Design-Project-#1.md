@@ -13,7 +13,13 @@ With all that implemented, our network configuration would look something like t
 ## Cisco Configuration
 For this, we used the basic configuration and didn't do much on the backend in order to get the network up and running at it's base. 
 
-However, after spending a lot of time attempting to get NetFlow running on this device. We stumbled across an forum that stated that NetFlow was not supported on this device. There are many links within our [resources](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/References) page that specify this. Our plan moving forward with this is to meet with Adam and either acquire a new switch, or continue forward with just the Ubiquiti router generating NetFlow. In my opinion, the later seems like a better option in my opinion as the Ubiquiti router seems to generating plenty of logs on it's own. We're also fairly certain that many of the logs that would be gathered would be very similar if not the same.
+However, after spending a lot of time attempting to get NetFlow running on this device. We stumbled across an forum that stated that NetFlow was not supported on this device. There are many links within our [resources](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/References) page that specify this. 
+
+**This `flow monitor <monitor-name>` should be the first step in gathering NetFlow.**
+
+![image](https://user-images.githubusercontent.com/31737046/136674406-0863bac0-6745-45e3-aa2b-b88ad30d6f9d.png)
+
+Our plan moving forward with this is to meet with Adam and either acquire a new switch, or continue forward with just the Ubiquiti router generating NetFlow. In my opinion, the later seems like a better option in my opinion as the Ubiquiti router seems to generating plenty of logs on it's own. We're also fairly certain that many of the logs that would be gathered would be very similar if not the same.
 
 ## Ubiquiti Configuration
 After going through the basic routing wizard and getting the network running. We used `softflowd` to generate NetFlow logs on this system. It was a fairly straightforward process that involved just simply installing the package and running a few commands. 
