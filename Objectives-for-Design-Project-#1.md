@@ -2,7 +2,8 @@
 
 * Configure Cisco switch ✅ 
 * Configure Ubiquiti Router ✅ 
-* Begin Generating NetFlow logs
+* Generate NetFlow on Cisco ❌ 
+* Generate Netflow on Ubiquiti ✅ 
 * Become Familiar with logs
-* Take notes and figure out what values will be important
+* Analyze Fields
 * ELK Stack Configuration
