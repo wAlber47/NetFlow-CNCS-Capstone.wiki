@@ -1,8 +1,7 @@
-For the first steps in our project, we need to attempt to configure the basic network and services that will be important to the project. This includes configuring the various routers to collect NetFlow logs, as well as setting up the ELK Stack that we will be using to analyze the logs that are gathered. The main issue that may stem from this is using virtual hardware, in our case GNS3 and Virtual Machines, or using physical hardware to create this network. For the purpose of this milestone, we're going to attempt to use GNS3. With all this said, here are the basic objectives that we have set forth in the Project Board. 
+For this first sprint, we've decided that we will focus on setting up the base network structure. This mainly includes setting up the Cisco switch and the Ubiquiti router and beginning to gather some NetFlow to see what the main differences between the two are. From here, we want to sort through some of these logs, just to get acclimated to the service. In addition to becoming  familiar with the service, we want to figure out what information from NetFlow we want to focus on.
 
-* Configure Cisco Router
-* Configure VyOS Router (Edge Router)
-* Begin Generating NetFlow logs
-* Send NetFlow logs to ELK Stack
+For both of us, this is our first time utilizing NetFlow, so getting familiar in this step will be really critical for the future success of our project. Below, you can see the Objectives page, which outlines the steps we will take. A link to the project board is also below, which provides a live look into what we accomplished during the first project, as well as who worked on what.
+
+[Link to Objectives](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Objectives-for-Design-Project-%231)
 
 [Link to Project Board](https://github.com/wAlber47/NetFlow-CNCS-Capstone/projects/1)
