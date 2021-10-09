@@ -13,6 +13,8 @@ With all that implemented, our network configuration would look something like t
 ## Cisco Configuration
 For this, we used the basic configuration and didn't do much on the backend in order to get the network up and running at it's base. 
 
+However, after spending a lot of time attempting to get NetFlow running on this device. We stumbled across an forum that stated that NetFlow was not supported on this device. There are many links within our [resources](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/References) page that specify this. Our plan moving forward with this is to meet with Adam and either acquire a new switch, or continue forward with just the Ubiquiti router generating NetFlow. In my opinion, the later seems like a better option in my opinion as the Ubiquiti router seems to generating plenty of logs on it's own. We're also fairly certain that many of the logs that would be gathered would be very similar if not the same.
+
 ## Ubiquiti Configuration
 After going through the basic routing wizard and getting the network running. We used `softflowd` to generate NetFlow logs on this system. It was a fairly straightforward process that involved just simply installing the package and running a few commands. 
 
@@ -39,4 +41,6 @@ From here, `softflowd` can be run through a few methods that we figured out. The
 ![image](https://user-images.githubusercontent.com/31737046/136673162-bfb1db1b-a809-46ab-acb1-05f5e2fdaa24.png)
 
 #### Output of the `sudo softflowctl statistics` command, (must be run while `softflowd` is running without the debug flag).
-![image](https://user-images.githubusercontent.com/31737046/136673356-e29497b5-118e-4650-8592-3bc68953e353.png)
+![image](https://user-images.githubusercontent.com/31737046/136673823-0f6f4fb0-b432-4aef-b385-6bab291fac72.png)
+
+## ELK Configuration
