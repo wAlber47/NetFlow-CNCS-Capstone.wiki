@@ -5,3 +5,4 @@
 * Begin Generating NetFlow logs
 * Become Familiar with logs
 * Take notes and figure out what values will be important
+* ELK Stack
