@@ -3,5 +3,5 @@
 * Configure Cisco switch
 * Configure Ubiquiti Router
 * Begin Generating NetFlow logs
-* Become Familiar with logs on both Networking Devices
+* Become Familiar with logs
 * Take notes and figure out what values will be important
