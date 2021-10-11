@@ -51,3 +51,7 @@ From here, `softflowd` can be run through a few methods that we figured out. The
 
 ## ELK Configuration
 As stated earlier, hosting an ELK stack on a Raspberry Pi isn't something that we're entirely sure you can do, but this section of the document will host our attempted configuration.
+
+First thing to do with the Pi was to get an Operating System loaded onto the SD Card. We chose to work with **Raspbian Buster**. It is a very basic Raspberry OS, the version we downloaded was the Lite version, meaning we only had command line access.
+
+After booting up for the first time and configuring SSH access, (and a few other things), with `sudo raspi-config`. We could now connected headlessly into the machine allowing for easy access in the future.
