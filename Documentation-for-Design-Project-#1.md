@@ -50,3 +50,4 @@ From here, `softflowd` can be run through a few methods that we figured out. The
 ![image](https://user-images.githubusercontent.com/31737046/136673823-0f6f4fb0-b432-4aef-b385-6bab291fac72.png)
 
 ## ELK Configuration
+As stated earlier, hosting an ELK stack on a Raspberry Pi isn't something that we're entirely sure you can do, but this section of the document will host our attempted configuration.
