@@ -3,6 +3,7 @@
 * [Deliverables](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Deliverables-for-Design-Project-%231)
 * [Objectives](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Objectives-for-Design-Project-%231)
 * [Documentation](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Documentation-for-Design-Project-%231)
+#### [Inventory](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Inventory)
 #### [References](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/References)
 
 ## Project Milestone #2
