@@ -6,15 +6,6 @@
 #### [Inventory](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Inventory)
 #### [References](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/References)
 
-## Project Milestone #2
-* 🚧 TODO 🚧 
-
-## Project Milestone #3
-* 🚧 TODO 🚧 
-
-## Project Milestone #4
-* 🚧 TODO 🚧 
-
 ##### [Potential Topic Ideas](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Potential-Topic-Ideas)
 ##### [Topic Decomposition](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Topic-Decomposition)
 
