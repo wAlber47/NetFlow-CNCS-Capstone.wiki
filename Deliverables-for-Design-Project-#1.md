@@ -4,4 +4,4 @@ For both of us, this is our first time utilizing NetFlow, so getting familiar in
 
 [Link to Objectives](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Objectives-for-Design-Project-%231)
 
-[Link to Project Board](https://github.com/wAlber47/NetFlow-CNCS-Capstone/projects/1)
+[Live Project Board](https://github.com/wAlber47/NetFlow-CNCS-Capstone/projects/1)
