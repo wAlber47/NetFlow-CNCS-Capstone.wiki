@@ -10,6 +10,13 @@ With all that implemented, our network configuration would look something like t
 
 ![image](https://user-images.githubusercontent.com/31737046/136672649-5a3ed60b-d174-4008-a88b-d0d42897fe4f.png)
 
+In person, it looks something like this:
+
+##### Ubiquiti Router Setup
+![image](https://user-images.githubusercontent.com/31737046/137228425-61ada46a-074f-4d29-b1ed-39da7dd48747.png)
+##### Cisco Switch Setup (without all PC's connected)
+![image](https://user-images.githubusercontent.com/31737046/137228451-e6af5759-87c6-411e-8db5-0b35752a9fd2.png)
+
 ## Cisco Configuration
 For this, we used the basic configuration and didn't do much on the backend in order to get the network up and running at it's base. 
 
@@ -70,3 +77,16 @@ With this problem in our way, we are going to scrap the ELK stack on a Raspberry
 After talking briefly, we've decided that while the Raspberry Pi's will still be used later, for this stage we will host the ELK Stack on a Virtual Machine running on an old laptop that I possess. 
 
 By loading an ISO onto VMWare player and using a bridged connection, we can set this up as if it was a device on the network. 
+
+## Field Analysis
+As stated in our objectives, we want to look into the data that NetFlow provides in order to specify which pieces will be the most important in the later stages of our project. This table breaks down the basic information that the service provides:
+| Data                   | Description                                                                                                              |
+|------------------------|--------------------------------------------------------------------------------------------------------------------------|
+| Source IP Address      | Where the packets are sent from                                                                                          |
+| Destination IP Address | Where the packets are going                                                                                              |
+| Source Port            | What port the packets are sent from                                                                                      |
+| Destination Port       | What port the packets are going to                                                                                       |
+| Protocol Number        | Represents the packet type, chart found [here](https://www.iana.org/assignments/protocol-numbers/protocol-numbers.xhtml) |
+| Size                   | The size, in bytes, of the packet                                                                                        |
+
+Obviously, from these the destination and sources will all be important, as we will be able to tell which protocols are being used as well as which hosts are performing activity on the network.
