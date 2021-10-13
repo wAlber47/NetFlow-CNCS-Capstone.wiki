@@ -4,6 +4,6 @@
 * Configure Ubiquiti Router ✅ 
 * Generate NetFlow on Cisco ❌ 
 * Generate Netflow on Ubiquiti ✅ 
-* Become Familiar with logs
-* Analyze Fields
-* ELK Stack Configuration
+* Become Familiar with logs ✅ 
+* Analyze Fields ✅ 
+* ELK Stack Configuration ❌ 
