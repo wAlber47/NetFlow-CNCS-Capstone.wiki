@@ -50,6 +50,8 @@ From here, `softflowd` can be run through a few methods that we figured out. The
 ![image](https://user-images.githubusercontent.com/31737046/136673823-0f6f4fb0-b432-4aef-b385-6bab291fac72.png)
 
 ## ELK Configuration
+
+#### Raspberry Pi
 As stated earlier, hosting an ELK stack on a Raspberry Pi isn't something that we're entirely sure you can do, but this section of the document will host our attempted configuration. After doing some brief research, it seems like most Raspberry Pi models do not have enough RAM in order to host an ELK stack. Even after seeing this, we continued to try to implement the stack. If it doesn't work we may have to implement a Virtual Machine or a new hosted system that can run the service. 
 
 First thing to do with the Pi was to get an Operating System loaded onto the SD Card. We chose to work with **Raspbian Buster**. It is a very basic Raspberry OS, the version we downloaded was the Lite version, meaning we only had command line access.
@@ -63,3 +65,8 @@ We spent some time working through a lot of other error messages that we were re
 The `status=127` error symbolizes an "Out of Memory" error. Meaning that our original thoughts when attempting this were true. 
 
 With this problem in our way, we are going to scrap the ELK stack on a Raspberry Pi idea, and boot up a Virtual Machine that will run and contain our ELK stack within a new hosted system. One that ideally has more than 1GB of RAM. 
+
+#### Laptop
+After talking briefly, we've decided that while the Raspberry Pi's will still be used later, for this stage we will host the ELK Stack on a Virtual Machine running on an old laptop that I possess. 
+
+By loading an ISO onto VMWare player and using a bridged connection, we can set this up as if it was a device on the network. 
