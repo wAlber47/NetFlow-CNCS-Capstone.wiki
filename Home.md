@@ -6,8 +6,10 @@
 #### [Inventory](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Inventory)
 #### [References](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/References)
 
-##### [Potential Topic Ideas](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Potential-Topic-Ideas)
+***
+
 ##### [Topic Decomposition](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Topic-Decomposition)
+##### [Potential Topic Ideas](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Potential-Topic-Ideas)
 
 ##### [References](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/References)
 ***
