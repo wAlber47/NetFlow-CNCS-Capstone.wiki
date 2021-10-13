@@ -1,8 +1,49 @@
 **References found for this project will be cited here.**
+## Project Milestone #1
 
+
+***
+##### ELK on Windows
+
+“Installing the ELK Stack on Windows.” Logz.Io, 7 Aug. 2017, https://logz.io/blog/elk-stack-windows/.
+***
+##### Raspberry Pi Headless Setup
+
+Jones, Tyler. “How to Enable SSH on Raspberry Pi OS Without a Screen.” Howchoo, 26 Feb. 2017, https://howchoo.com/g/ote0ywmzywj/how-to-enable-ssh-on-raspbian-without-a-screen.
+***
+##### ELK Stack 217 Error
+
+“Elasticsearch Service Failing.” Discuss the Elastic Stack, 17 July 2017, https://discuss.elastic.co/t/elasticsearch-service-failing/93447.
+***
+##### NEtflow Configuration Guide
+
+“Flexible Netflow Configuration Guide, Cisco IOS Release 15M&T - Customizing Flexible NetFlow Flow Records and Flow Monitors [Cisco IOS 15.4M&T].” Cisco, https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fnetflow/configuration/15-mt/fnf-15-mt-book/cust-fnflow-rec-mon.html. Accessed 13 Oct. 2021.
+***
+##### Cisco Forum Regarding 3750X Netflow
+
+3750X Netflow Configuration. 21 Nov. 2013, https://community.cisco.com/t5/network-management/3750x-netflow-configuration/td-p/2409799.
+***
+##### Using Softflowd
+
+“Installing and Using Softflowd.” IT Blog, 10 Oct. 2017, https://ixnfo.com/en/installing-and-using-softflowd.html.
+***
+##### Adding Debian Packages to Raspberry Pi
+
+https://help.ui.com/hc/en-us/articles/205202560-EdgeRouter-Add-Debian-Packages-to-EdgeOS
+***
+##### Softflowd Manpage
+
+Ubuntu Manpage: Softflowd — Traffic Flow Monitoring. http://manpages.ubuntu.com/manpages/bionic/man8/softflowd.8.html. Accessed 13 Oct. 2021.
+***
+##### Raspbian Images
+
+Index of /Raspbian/Images. https://downloads.raspberrypi.org/raspbian/images/. Accessed 13 Oct. 2021.
+***
+##### Running ELK Stack on Raspberry Pi
+
+“Going Smaller: Deploying ELK Stack to the Raspberry Pi.” Logz.Io, 17 July 2017, https://logz.io/blog/elk-stack-raspberry-pi/.
 ***
 ##### Basic overview of what NetFlow does and why it is important.
 
 Sommer, Robin, and Anja Feldmann. “NetFlow: Information Loss or Win?” Proceedings of the 2nd ACM SIGCOMM Workshop on Internet Measurment, Association for Computing Machinery, 2002, pp. 173–74. ACM Digital Library, https://doi.org/10.1145/637201.637226.
-
 ***
