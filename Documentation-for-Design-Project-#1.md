@@ -56,7 +56,7 @@ First thing to do with the Pi was to get an Operating System loaded onto the SD 
 
 After booting up for the first time and configuring SSH access, (and a few other things), with `sudo raspi-config`. We could now connected headlessly into the machine allowing for easy access in the future.
 
-We spent some time working through a lot of other error messages that we were recieving, once we got to this one:
+We spent some time working through a lot of other error messages that we were receiving, once we got to this one:
 
 ![image](https://user-images.githubusercontent.com/31737046/137147712-ef7a0ee1-1190-48f9-aee1-ae6a7e9aa54c.png)
 
