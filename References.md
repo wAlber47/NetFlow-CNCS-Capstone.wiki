@@ -1,7 +1,9 @@
 **References found for this project will be cited here.**
 ## Project Milestone #1
+***
+##### ELK on Ubuntu
 
-
+“How To Install Elasticsearch, Logstash, and Kibana (Elastic Stack) on Ubuntu 20.04.” DigitalOcean, https://www.digitalocean.com/community/tutorials/how-to-install-elasticsearch-logstash-and-kibana-elastic-stack-on-ubuntu-20-04. Accessed 13 Oct. 2021.
 ***
 ##### ELK on Windows
 
