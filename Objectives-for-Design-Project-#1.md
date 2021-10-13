@@ -6,4 +6,6 @@
 * Generate Netflow on Ubiquiti ✅ 
 * Become Familiar with logs ✅ 
 * Analyze Fields ✅ 
-* ELK Stack Configuration ❌ 
+* ELK Stack Configuration ❌
+
+#### [Live Project Board](https://github.com/wAlber47/NetFlow-CNCS-Capstone/projects/1) 
