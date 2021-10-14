@@ -50,10 +50,10 @@ From here, `softflowd` can be run through a few methods that we figured out. The
 #### Output of the `sudo /etc/init.d/softflowd restart` command with the debug flag in the configuration file.
 ![image](https://user-images.githubusercontent.com/31737046/136673291-f5eb60a0-ba80-4fae-a508-a97275027b7d.png)
 
-#### Output of the `sudo softflowd dump-flows` command without the debug flag in the configuration file.
+#### Output of the `sudo /etc/init.d/softflowd restart` + `sudo softflowctl dump-flows` command without the debug flag in the configuration file.
 ![image](https://user-images.githubusercontent.com/31737046/136673162-bfb1db1b-a809-46ab-acb1-05f5e2fdaa24.png)
 
-#### Output of the `sudo softflowctl statistics` command, (must be run while `softflowd` is running without the debug flag).
+#### Output of the `sudo /etc/init.d/softflowd restart` + `sudo softflowctl statistics` command, (must be run while `softflowd` is running without the debug flag).
 ![image](https://user-images.githubusercontent.com/31737046/136673823-0f6f4fb0-b432-4aef-b385-6bab291fac72.png)
 
 ## ELK Configuration
