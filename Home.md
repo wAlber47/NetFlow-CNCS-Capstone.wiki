@@ -7,7 +7,8 @@
 #### [Overview Video](https://streamable.com/g30k4m)
 ***
 ## Project Milestone #2
-* 🚧 TO DO 🚧 
+*
+* [Deliverables ](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Documentation-for-Design-Project-%232)
 
 ***
 ## Project Milestone #3
