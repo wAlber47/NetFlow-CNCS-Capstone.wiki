@@ -2,7 +2,7 @@
 
 * ELK Configuration
 * Talk to Adam about Switch
-    * Possibly have to gather new Switch
+    * Possibly have to gather new switch
 * Set up Remote Access
 * Research and Analyze NetFlow Logs
 * Apache Website Configuration
