@@ -5,6 +5,8 @@ After talking with Adam about our issues with the Cisco switch and it's lack of 
 ![image](https://user-images.githubusercontent.com/31737046/141654699-0d43d6b5-5eb8-4ea3-acc8-1b23effe670e.png)
 Setting up this device on the network and completing the initial configuration was really simple, as the only new thing to become familiar with was the command line interface and it's differences from Cisco IOS.
 
+Upon further research we concluded that this switch is not compatible with Netflow, it is geared towards another program named SFlow. It seems that the only Juniper models that would work with NetFlow would the MX models. Although we do have NetFlow up and successfully running on the router. 
+
 ## Remote Access
 To allow remote access to the network, we set up a new Google account and downloaded Chrome Remote desktop onto the laptop. This allows for SSH and RDP into other systems, as well as the ability to connect to the switch through the management port.
 
