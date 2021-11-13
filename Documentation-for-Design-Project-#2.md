@@ -12,3 +12,4 @@ To allow remote access to the network, we set up a new Google account and downlo
 
 ## ELK Setup
 In the last milestone, we had trouble setting up the ELK stack on the Raspberry Pi due to a lack of memory on the device. Now the issues are coming from installing the services that ELK needs to function on a Windows machine. The dependencies that are required seem to not work for us, it could be due to the laptop being old or us configuring something wrong. Due to this, we are now attempting to run the ELK Stack on a Virtual Machine that is being run on the laptop.
+
