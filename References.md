@@ -51,7 +51,27 @@ Sommer, Robin, and Anja Feldmann. “NetFlow: Information Loss or Win?” Procee
 ***
 
 ## Project Milestone #2
-##### Short description of reference goes here
+##### Hospital Network Configurations
 
-MLA Citation goes here
+ManageEngine. “Healthcare IT Risk Mitigation - A Network Centric Approach.” ManageEngine, https://www.manageengine.com/products/netflow/healthcare-it-risk-mitigation-wp.html.
+***
+##### Hospital Network Configurations
+
+Hirad, Homan M. “Hospital Network Infrastructure: A Modern Look Into the Network Backbone with Real Time Visibility.” EPublications at Regis University, 2020, https://epublications.regis.edu/cgi/viewcontent.cgi?article=1359&amp;context=theses.
+***
+##### Elasticsearch Error
+
+“Kill Error.” Discuss the Elastic Stack, 1 Feb. 2021, https://discuss.elastic.co/t/kill-error/262786.
+***
+##### Netflow with ELK Stack
+
+“Step-by-Step Setup of ELK for NetFlow Analytics.” Cisco Blogs, 2 Dec. 2014, https://blogs.cisco.com/security/step-by-step-setup-of-elk-for-netflow-analytics.
+***
+##### Resetting Juniper Switch
+
+Recovering the Root Password on EX Series Switches. https://kb.juniper.net/InfoCenter/index?page=content&id=KB14102. Accessed 14 Nov. 2021.
+***
+##### ELK on Windows
+
+“Installing the ELK Stack on Windows.” Logz.Io, 7 Aug. 2017, https://logz.io/blog/elk-stack-windows/.
 ***
