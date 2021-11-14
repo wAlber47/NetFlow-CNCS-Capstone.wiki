@@ -1,4 +1,4 @@
-**Here you can see the list of objectives we've outlined for our first project milestone.**
+**Here you can see the list of objectives we've outlined for our second project milestone.**
 
 * ELK Configuration
 * Configure New Switch
