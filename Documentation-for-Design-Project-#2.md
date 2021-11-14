@@ -38,3 +38,6 @@ All of these things should generate a good amount of logs that we can use to loo
 
 Here we can see the logs uploaded to ELK's dashboards:
 
+## Apache Server
+Very simple setup, website hosted on the Raspberry Pi, (192.168.1.50). Right now just holds a very simple HTML site, will expand later to hold a exploitable website of sorts.
+
