@@ -1,4 +1,4 @@
-**Welcome to our Senior Capstone project. The end goal of this project is to create a security monitoring system that uses NetFlow logs to send alerts when certain malicious activities are detected.**
+**Welcome to our Senior Capstone project. The end goal of this project is to utilize NetFlow logs to detect certain malicious activities.**
 ## Project Milestone #1
 * [Deliverables](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Deliverables-for-Design-Project-%231)
 * [Objectives](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Objectives-for-Design-Project-%231)
