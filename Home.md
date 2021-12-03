@@ -24,7 +24,7 @@
 #### [Inventory](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Inventory)
 #### [Abstract](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Abstract)
 #### [Problem & Purpose Statements](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Problem-&-Purpose-Statements)
-#### [Dependency Table]*https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Dependency-Table)
+#### [Dependency Table](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Dependency-Table)
 #### [References](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/References)
 ***
 ##### [Topic Decomposition](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Topic-Decomposition)
