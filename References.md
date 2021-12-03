@@ -75,3 +75,35 @@ Recovering the Root Password on EX Series Switches. https://kb.juniper.net/InfoC
 
 “Installing the ELK Stack on Windows.” Logz.Io, 7 Aug. 2017, https://logz.io/blog/elk-stack-windows/.
 ***
+##### NetFlow Basic Guide
+
+Complete Guide to Netflow: How Netflow & Its Components Work. Netflow Monitoring Tools. https://www.firewall.cx/networking-topics/protocols/netflow/1257-netflow-basics-netflow-components-rfc-history.html. Accessed 3 Dec. 2021.
+***
+##### What is NetFlow
+
+“What Is Netflow – Netflow Monitoring Guide.” EG Innovations, 19 Sept. 2019, https://www.eginnovations.com/blog/what-is-netflow/.
+***
+##### NetFlow Still Matters
+
+“Why Netflow Data Still Matters.” SEI Blog, https://insights.sei.cmu.edu/blog/why-netflow-data-still-matters/. Accessed 3 Dec. 2021.
+***
+##### Utilizing NetFlow to Capture Modern Threats
+
+“Technical Paper Modern Security Landscape Scaling Threats Motion.” Cisco Umbrella, https://umbrella.cisco.com/info/technical-paper-modern-security-landscape-scaling-threats-motion. Accessed 3 Dec. 2021.
+***
+##### 2021 Threat Landscape
+
+“Midyear 2021 Cybersecurity Landscape Review: Attacks From All Angles Abound.” Trend Micro, 16 Sept. 2021, https://www.trendmicro.com/en_us/research/21/i/midyear-2021-cybersecurity-landscape-review.html.
+***
+##### Threat Trends
+
+2021 Cyber Security Threat Trends- Phishing, Crypto Top the List. https://learn-umbrella.cisco.com/ebook-library/2021-cyber-security-threat-trends-phishing-crypto-top-the-list. Accessed 3 Dec. 2021.
+***
+##### Visualizing NetFlow Data
+
+Abramov, A. G. “Collection, Analysis and Interactive Visualization of NetFlow Data: Experience with Big Data on the Base of the National Research Computer Network of Russia.” Lobachevskii Journal of Mathematics, vol. 41, no. 12, Dec. 2020, pp. 2525–34. Springer Link, https://doi.org/10.1134/S1995080220120021.
+***
+##### NetFlow and Malicious Traffic
+
+Campazas-Vega, Adrián, et al. “Flow-Data Gathering Using NetFlow Sensors for Fitting Malicious-Traffic Detection Models.” Sensors, vol. 20, no. 24, Jan. 2020, p. 7294. www.mdpi.com, https://doi.org/10.3390/s20247294.
+***
