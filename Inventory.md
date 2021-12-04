@@ -6,4 +6,6 @@
 | elk-stack | 192.168.1.10         | ELK              | Raspberry Pi 3B | Down        |
 | elk-stack | 192.168.1.15         | ELK              | Windows Laptop  | **Operational** |
 | MainPC    | 192.168.1.101 (DHCP) | Main Workstation | Windows 10 PC   | **Operational** |
-| RowanPC   | 192.168.1.102 (DHCP) | Log Generator    | Windows 10 PC   | Disconnected|
+| Roommate #1 PC   | 192.168.1.102 (DHCP) | Log Generator    | Windows 10 PC   | Disconnected | 
+| Roommate #2 PC   | 192.168.1.103 (DHCP) | Log Generator    | Windows 10 PC   | Disconnected |
+| Roommate #3 PC   | 192.168.1.103 (DHCP) | Log Generator    | Windows 10 PC   | Disconnected |
