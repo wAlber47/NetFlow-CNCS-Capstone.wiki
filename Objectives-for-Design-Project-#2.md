@@ -4,6 +4,6 @@
 * Set up Remote Access ✔️ 
 * ELK Configuration ✔️ 
 * Research and Analyze NetFlow Logs ✔️ 
-* Apache Website Configuration
+* Apache Website Configuration 
 
 #### [Live Project Board](https://github.com/wAlber47/NetFlow-CNCS-Capstone/projects/1) 
