@@ -20,6 +20,8 @@
 ##### references
 ##### overview video
 ***
+### [William's Reflections](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Reflections---William-Alber)
+### [Mason's Reflections](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Reflections---Mason-Tripp)
 #### [Inventory](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Inventory)
 #### [Abstract](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Abstract)
 #### [Problem & Purpose Statements](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Problem-&-Purpose-Statements)
