@@ -2,5 +2,6 @@ The main goal of Sprint #1 will to define the attacks that we want to leverage a
 
 Overall, the goal of this Sprint is simple. Firstly, we wish to define the attacks that we want to leverage against the network. With that information we will create a fairly basic report outlining our findings. This will then allow us to modify the web server that we previously created to be vulnerable to the types of attacks we defined.
 
-[Link to Objectives]
+[Link to Objectives](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Objectives-for-Sprint-%231)
+
 [Live Project Board](https://github.com/wAlber47/NetFlow-CNCS-Capstone/projects/3)
