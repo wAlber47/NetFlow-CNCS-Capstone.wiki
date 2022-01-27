@@ -14,7 +14,11 @@
 ##### [Overview Video](https://streamable.com/maknhd)
 ***
 ## Sprint #1
-TODO 🚧 
+* [Deliverables](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Deliverables-for-Sprint-%231)
+* [Objectives](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Objectives-for-Sprint-%231)
+* [Documentation](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Documentation-for-Sprint-%231)
+##### references
+##### overview video
 ***
 #### [Inventory](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Inventory)
 #### [Abstract](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Abstract)
