@@ -1,0 +1,1 @@
+**Page will serve to host Mason's weekly reflections.**
