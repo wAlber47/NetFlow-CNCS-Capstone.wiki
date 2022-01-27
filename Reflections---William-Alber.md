@@ -1,0 +1,1 @@
+**Page will serve to host William's weekly reflections.**
