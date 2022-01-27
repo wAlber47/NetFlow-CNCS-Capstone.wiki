@@ -1,4 +1,4 @@
-Here you can see the list of objectives we've outlined for our first project sprint.
+**Here you can see the list of objectives we've outlined for our first project sprint.**
 
 * Research Attack Types
 * Create Report on Research
