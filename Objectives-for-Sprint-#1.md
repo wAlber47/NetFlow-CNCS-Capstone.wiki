@@ -5,4 +5,6 @@
 * Discuss & Determine the Attack Types
 * Configure the Vulnerable Server
 
+###### Due to the nature of this Sprint, we will be focusing on these objectives together and not splitting the tasks between us.
+
 [Live Project Board](https://github.com/wAlber47/NetFlow-CNCS-Capstone/projects/3)
