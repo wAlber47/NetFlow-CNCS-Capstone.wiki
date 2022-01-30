@@ -1,7 +1,6 @@
 **This is the main page for hosting the documentation that we have from our first sprint's deliverables.**
-***
 
-## Researching Attack Types
+# Researching Attack Types
 These three attacks are the ones that we've established as being possible viable to detect via NetFlow.
 ***
 
@@ -36,3 +35,6 @@ Overall, we believe that these three attacks allow us to do the following:
 * Configure out server/network to be vulnerable to these types of attacks.
 * Test these attacks by performing them on our own.
 * Most importantly, creating alerts that notify us of attacks that are going on within the network.
+
+# Configuring the Vulnerable Server
+🚧 TODO 🚧 
