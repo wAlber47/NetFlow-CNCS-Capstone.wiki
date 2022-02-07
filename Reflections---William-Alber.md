@@ -1,4 +1,8 @@
 **Page will serve to host William's weekly reflections.**
+### Week #3 Reflection (2/6/2021)
+Last week was all pretty straightforward researched based work, this week we translated that work into hands on work with our environment. We found some tools that will let us run a DoS attack against the network and made progress in understanding and utilizing MiTM attacks on the network. Overall, I think that the hardest piece for this week was definitely thinking about the ways to actually accomplish a MiTM attack as neither of us have any experience with it. This will most likely be the hardest milestone going forward.
+
+For next week, we plan on going through and having a solid Sprint Report meeting. Other than that most of the work entails moving forward into a new Sprint, in which we will actually leverage these attacks against our network, (or at least attempt to).
 
 ***
 ### Week #2 Reflection (1/30/2021)
