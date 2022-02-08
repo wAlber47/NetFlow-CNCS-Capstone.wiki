@@ -10,6 +10,9 @@ One of the most simplistic cyber security attacks, this attack is meant to shut 
 #### NetFlow Viability
 Obviously with this attack, NetFlow should detect a large amount of traffic coming in from a variety of different sources. From our initial research, we've found some [sources](https://www.netflowlogic.com/wp-content/uploads/2018/05/NetFlow-based_DDoS_Detection_Solution_Guide_2.5.1.pdf) outlining how to utilize NetFlow to detect and alert for DoS attacks. Whether we execute this attack on a low scale from a single source, use multiple sources, or even possible utilize a BotNet, we see no scenario where NetFlow would not detect this kind of attack. 
 
+#### Possible DDoS Simulator 
+When trying to find a DDoS Simulator I searched for a significant amount of time. I mostly found services that require payment or a subscription. I eventually came across a couple open-source simulators on github and I skimmed through them to make sure that they would work. I eventually singled it down to one that I think will work. DDOSIM is the simulator that we chose to take into this next sprint. It appears to operate on layer 7, which is perfect because we are trying to DDoS a web server. The majority of the code is shell code which should work for our purposes. Although I can't access the wiki, however it seems pretty self-explanatory
+
 ***
 
 ### Man in the Middle
