@@ -17,7 +17,7 @@
 * [Deliverables](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Deliverables-for-Sprint-%231)
 * [Objectives](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Objectives-for-Sprint-%231)
 * [Documentation](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Documentation-for-Sprint-%231)
-##### references
+##### [References](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/References#sprint-1)
 ##### overview video
 ***
 ### [William's Reflections](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Reflections---William-Alber)
