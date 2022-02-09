@@ -40,4 +40,6 @@ Overall, we believe that these three attacks allow us to do the following:
 * Most importantly, creating alerts that notify us of attacks that are going on within the network.
 
 # Configuring the Vulnerable Server
-🚧 TODO 🚧 
+For this, we created a basic Apache website that we can then use to leverage attacks against. This was created on our local network, and for now is hosted on a Virtual Machine as we were running into issues with the Raspberry Pi and simply decided to scrap it for now.
+
+This machine also has been secured using techniques that we have learned up until now.
