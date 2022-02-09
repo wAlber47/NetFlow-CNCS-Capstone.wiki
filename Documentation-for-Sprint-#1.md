@@ -43,3 +43,12 @@ Overall, we believe that these three attacks allow us to do the following:
 For this, we created a basic Apache website that we can then use to leverage attacks against. This was created on our local network, and for now is hosted on a Virtual Machine as we were running into issues with the Raspberry Pi and simply decided to scrap it for now.
 
 This machine also has been secured using techniques that we have learned up until now.
+
+In addition this, we have another virtual machine created with DVWA configured. This is in case one of our attacks doesn't work out as we hope and need to pivot to a different attack method.
+
+# Tools & Software
+Includes some of the tools that we've found that may help us in accomplishing our project goals.
+### DDOSIM
+todo
+### Possible WiFi Network
+todo - for executing mitm attack
