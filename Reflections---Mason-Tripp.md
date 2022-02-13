@@ -1,4 +1,8 @@
-### Week 3 Reflecion:
+### Week 4 Reflection: 
+
+This week was all about tying up loose ends. We needed to translate all of our research into GitHub and finalize our Sprint Report. We spent some time discussing the attacks that we originally chose to leverage against our vulnerable web server. We learned that since we don't have Wi-Fi capabilities within our network it would be hard to simulate a realistic man-in-the-middle attack. So the man-in-the-middle attacks would simulate if someone were to already have physical access to the environment. Other than that we are preparing ourselves and making sure we are ready to leverage those attacks against the web server in the next Sprint. In addition, we need to spend time getting to know how the DDoS simulator works and how it appears in NetFlow.
+
+### Week 3 Reflection:
 
 This week, similarly to last week involved a lot of research on my part. I spent a significant amount of time trying to find DoS simulators that we could use against our webserver. There were many options out there however a lot of them cost money or the wouldn't work with our environment for one reason or another. But I didn't eventually find one that I believe will work with our environment and it is also free and open source. Will was working on trying to find out how we can also simulate MiTM attacks. Next week will be about attempting implementation and working out kinks. Depending on the success of the implementation we may be able to start conducting the attacks and become familiar with how the appear the ELK stack.
 
