@@ -122,3 +122,8 @@ https://www.comptia.org/content/guides/what-is-a-ddos-attack-how-it-works
 https://www.netflowlogic.com/wp-content/uploads/2018/05/NetFlow-based_DDoS_Detection_Solution_Guide_2.5.1.pdf
 ***
 
+#### NetFlow vs sFlow in DDoS Detection
+
+https://www.darkreading.com/attacks-breaches/netflow-or-sflow-for-fastest-ddos-detection-
+***
+
