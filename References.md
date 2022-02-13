@@ -113,7 +113,12 @@ Campazas-Vega, Adrián, et al. “Flow-Data Gathering Using NetFlow Sensors for 
 
 Alanackart. “Alanackart/DDOSIM: Source Code of DDOSIM - Layer 7 Ddos Simulator.” GitHub, https://github.com/alanackart/DDOSIM. 
 *** 
+#### How DDoS Attacks Work
+
+https://www.comptia.org/content/guides/what-is-a-ddos-attack-how-it-works
+***
 ##### NetFlow Detection using Splunk
 
 https://www.netflowlogic.com/wp-content/uploads/2018/05/NetFlow-based_DDoS_Detection_Solution_Guide_2.5.1.pdf
 ***
+
