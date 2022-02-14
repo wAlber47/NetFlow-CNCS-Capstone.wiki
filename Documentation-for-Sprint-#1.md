@@ -53,4 +53,4 @@ Includes some of the tools that we've found that may help us in accomplishing ou
 When trying to find a DDoS Simulator I searched for a significant amount of time. I mostly found services that require payment or a subscription. I eventually came across a couple open-source simulators on GitHub and I skimmed through them to make sure that they would work. I eventually singled it down to one that I think will work. DDOSIM is the simulator that we chose to take into this next sprint. It appears to operate on layer 7, which is perfect because we are trying to DDoS a web server. The majority of the code is shell code which should work for our purposes. Although I can't access the wiki, however it seems pretty self-explanatory
 
 ### Possible WiFi Network
-todo - for executing mitm attack
+Due to the lack of a WiFi network within our environment, the MiTM attack will have to be emulated as if an attacker already has physical access to the environment. With this in mind NetFlow will most likely look for a large amount of packets from different services all coming from the same IP Address, as if someone is sniffing packets on the network. 
