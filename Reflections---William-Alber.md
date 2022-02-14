@@ -1,6 +1,7 @@
 ### Week #4 Reflection (2/13/2021)
 Finishing up the first sprint of the four was pretty easy and went as planned. Most of the work this week was just about bringing all our research together into the report and configuring the server. No real issues in this week, moving forward into the next sprint should go as planned. Hopefully all the research we've done in these past few weeks translate well into real world execution. 
 
+***
 ### Week #3 Reflection (2/6/2021)
 Last week was all pretty straightforward researched based work, this week we translated that work into hands on work with our environment. We found some tools that will let us run a DoS attack against the network and made progress in understanding and utilizing MiTM attacks on the network. Overall, I think that the hardest piece for this week was definitely thinking about the ways to actually accomplish a MiTM attack as neither of us have any experience with it. This will most likely be the hardest milestone going forward.
 
