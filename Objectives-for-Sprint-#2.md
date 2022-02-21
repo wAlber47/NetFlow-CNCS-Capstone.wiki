@@ -2,7 +2,7 @@
 
 * Testing the Attacks
 * Analyzing Attacks through ELK
-* Documenting Attack Steps
+* Documenting Steps of Attack
 * Theorizing Alerting Structure
 
 [Live Project Board](https://github.com/wAlber47/NetFlow-CNCS-Capstone/projects/4)
