@@ -1,3 +1,8 @@
+### Week #5 Reflection (2/14/2021)
+Getting into sprint two was pretty straightforward so far. We went about looking into SSH attempts and how NetFlow react to them through our ELK Stack. The information there should allow us to create alerts fairly easy, (as hoped for in sprint one). I'm hoping that next week, when we go about working on the DoS attack that it goes just as smoothly as this week. 
+
+As I find each week working on this, it's becoming much easier for me to navigate through Kibana. Maybe part of our research in the future can revolve around implementing some different dashboards/visualizations if time permits. 
+***
 ### Week #4 Reflection (2/13/2021)
 Finishing up the first sprint of the four was pretty easy and went as planned. Most of the work this week was just about bringing all our research together into the report and configuring the server. No real issues in this week, moving forward into the next sprint should go as planned. Hopefully all the research we've done in these past few weeks translate well into real world execution. 
 
