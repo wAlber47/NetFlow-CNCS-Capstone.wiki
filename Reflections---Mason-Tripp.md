@@ -1,3 +1,7 @@
+### Week 5 Reflection: 
+
+This week was all about preparing ourselves for the tests that we are going to do on the vulnerable web server. We looked into SSH and how they would show up in NetFlow and in our ELK stack. We believe that with this information and the help of the ELK stack we will be able to create alerts. Hopefully next week we will get into actually simulating the attacks. We haven't really given a ton more thought on the men in the middle attacks. For now I believe we're just going to focus on SSH and the DoS attacks. He also talked about the idea of creating multiple visualizations in Kibana.
+
 ### Week 4 Reflection: 
 
 This week was all about tying up loose ends. We needed to translate all of our research into GitHub and finalize our Sprint Report. We spent some time discussing the attacks that we originally chose to leverage against our vulnerable web server. We learned that since we don't have Wi-Fi capabilities within our network it would be hard to simulate a realistic man-in-the-middle attack. So the man-in-the-middle attacks would simulate if someone were to already have physical access to the environment. Other than that we are preparing ourselves and making sure we are ready to leverage those attacks against the web server in the next Sprint. In addition, we need to spend time getting to know how the DDoS simulator works and how it appears in NetFlow.
