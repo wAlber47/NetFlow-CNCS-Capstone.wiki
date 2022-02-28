@@ -1,3 +1,7 @@
+### Week 6 Reflection
+
+This week was dedicated to starting the attacks on the vulnerable web server and viewing them on NetFlow. We successfully got the attack to be picked up by NetFlow and we will have to take more time to analyze the packets and the alerts to find the best way to be notified that a DoS attack is in progress.  We will look to continue on with this attack and will possibly move on to other attacks like the MiTM attack if time permits and the alerts are finished with regards to the DoS attack.
+
 ### Week 5 Reflection: 
 
 This week was all about preparing ourselves for the tests that we are going to do on the vulnerable web server. We looked into SSH and how they would show up in NetFlow and in our ELK stack. We believe that with this information and the help of the ELK stack we will be able to create alerts. Hopefully next week we will get into actually simulating the attacks. We haven't really given a ton more thought on the men in the middle attacks. For now I believe we're just going to focus on SSH and the DoS attacks. He also talked about the idea of creating multiple visualizations in Kibana.
