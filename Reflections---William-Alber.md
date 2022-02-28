@@ -1,3 +1,6 @@
+### Week #6 Reflection (2/27/2021)
+Continued work on testing the attacks, this weeks focus was on the DoS attacks. Everything is going pretty smoothly, the attacks are getting picked up by NetFlow so far. We have to take some time to look through the logs and figure out a way that we could alert on them which may be tricky. Hopefully we have enough time to dive into the MiTM attacks this upcoming week and there are no complications.
+***
 ### Week #5 Reflection (2/14/2021)
 Getting into sprint two was pretty straightforward so far. We went about looking into SSH attempts and how NetFlow react to them through our ELK Stack. The information there should allow us to create alerts fairly easy, (as hoped for in sprint one). I'm hoping that next week, when we go about working on the DoS attack that it goes just as smoothly as this week. 
 
