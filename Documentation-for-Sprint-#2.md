@@ -25,7 +25,7 @@ _Simulating an attack with unknown credentials **(Unsuccessful Connection)**_<br
 ![image](https://user-images.githubusercontent.com/31737046/156898568-98694e70-5c4e-4c8c-a546-7acd26bf761a.png)
 
 #### Threat Hunting
-
+🚧 🔥 🚧 Issues 🚧 🔥 🚧 
 ***
 ### Brute Force 
 In a similar fashion to the SSH Compromise, however this will involve us attempting to gain access through a dictionary attack of the vulnerable box. 
@@ -34,20 +34,20 @@ _Initiating and completing the Brute Force Attack using Hydra_<br/>
 ![image](https://user-images.githubusercontent.com/31737046/156900004-7517e727-9087-4d56-981f-c5d429b72ca0.png)
 
 #### Threat Hunting
-
+🚧 🔥 🚧 Issues 🚧 🔥 🚧 
 ***
 ### Denial of Service (DoS)
 By using a commercial or open source tool, we will attempt to take down the web server. 
 #### Attacking the Network
 
 #### Threat Hunting
-
+🚧 🔥 🚧 Issues 🚧 🔥 🚧 
 ***
 ### Man in the Middle (MiTM)
 The most challenging of the attacks, here we will simulate an attacker that has gained physical access to the network and is placing themselves in the middle of network traffic.
 #### Attacking the Network
 
 #### Threat Hunting
-
+🚧 🔥 🚧 Issues 🚧 🔥 🚧 
 ***
 ## Issues and Mitigations
