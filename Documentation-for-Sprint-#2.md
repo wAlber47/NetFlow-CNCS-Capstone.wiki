@@ -70,5 +70,10 @@ At this point we were very confused and weren't quite sure where to proceed to. 
 We firmly believe that this is our issue, and that leads us to a few solutions that we've thought of that can help get the project back on track.
 
 ##### Acquire NetFlow Compatible Hardware
-If we were able to utilize a switch with NetFlow capabilties
- 
+If we were able to utilize a switch with NetFlow capabilities then we believe that we could generate NetFlow at that level and it would pick up our required information.
+
+##### Packet Tracer Implementation
+From initial research, it seems like Packet Tracer has the ability to run and generate NetFlow, while this would require a slight shift in scope, we could implement this in a larger environment. Another possibility includes finding a way to generate the same data and export it in a way. 
+
+#### Wireshark Data
+This program also includes the ability to view Data as NetFlow, however we're not sure if it allows us to collect NetFlow or just view data in the Wireshark. After some research we think that we can use Wireshark to generate the NetFlow with some tweaks but we're not sure if that would solve the overarching problem. 
