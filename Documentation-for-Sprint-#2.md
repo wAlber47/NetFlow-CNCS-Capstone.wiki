@@ -9,7 +9,7 @@ In order to actually run the attacks against our environment, we needed yet anot
 
 This machine being on the network should allow Mason to remotely connect as well and leverage attacks on his own. 
 
-The setup for this machine followed the defaults, the reason that we chose Kali was due to the amount of tools that come pre-installed and ready to go on this Linux distribution. This will allow us to easily leverage our attacks; SSH Connections, Brute Force (newly added), Denial of Service, and Man in the Middle. Hopefully all of these attacks should go smoothly, but if one doesn't work out the way we hope then we hope that utilizing three of them suffices for the project.
+The setup for this machine followed the defaults, the reason that we chose Kali was due to the amount of tools that come pre-installed and ready to go on this Linux distribution. This will allow us to easily leverage our attacks; SSH Connections, Brute Force (newly added), and Denial of Service. Hopefully all of these attacks should go smoothly, but if one doesn't work out the way we hope then we hope that utilizing three of them suffices for the project.
 
 Overall, this sprint will consist of us leveraging the attacks two times each. The first time will be testing it to see how it works and **if** it works. Once it is confirmed to be working we will then run it again while collecting NetFlow on the environment to see how the data looks in Kibana. These two phases should play out in a fashion very similar to us being the threat actors, then us being the threat hunters. 
 
@@ -51,12 +51,24 @@ Although with these the sites never crashed, they should still serve their purpo
 
 #### Threat Hunting
 🚧 🔥 🚧 Issues 🚧 🔥 🚧 
-***
-### Man in the Middle (MiTM)
-The most challenging of the attacks, here we will simulate an attacker that has gained physical access to the network and is placing themselves in the middle of network traffic.
-#### Attacking the Network
-
-#### Threat Hunting
-🚧 🔥 🚧 Issues 🚧 🔥 🚧 
-***
+*** 
 ## Issues and Mitigations
+The threat hunting period of this project led us into a lot of unforeseen issues that may force us to pivot our project slightly or require new hardware to be implemented. The following is a short explanation of the issues that we've been tackling in the past week of the sprint.
+
+![image](https://user-images.githubusercontent.com/31737046/156937365-3c93da7d-d4cd-4f66-a080-25f4b7ca6555.png)
+
+Above is the diagram of our environment. As previously explained, our goal is to send malicious traffic from the Kali machine to the vulnerable server. However, since the NetFlow is being generated on the router, the desired traffic never passes through that device and the NetFlow is never generated. We first noticed this after completing the first stage of our attacks and beginning to locate the desired traffic. When we noticed nothing was populating in the NetFlow logs, we ran it in debug mode to confirm what we thought. 
+
+After a little trial and error we began troubleshooting the issue. Our first step involved us modifying the environment to look as follows:
+
+![image](https://user-images.githubusercontent.com/31737046/156937574-27dd206f-d7a6-45a9-b718-1d890628d84d.png)
+
+Since our original idea to generate NetFlow on the switch didn't pan out, we decided to remove this aspect from the environment. We hoped that this would fix the issue as it forces the traffic to travel through the router. However, this was not the case, we ran our Brute Force attack, which should generate a lot of logs and at the very least one NetFlow session. All we saw in the logs was traffic being sent to the Kali machine, there were no flows which listed Kali as the sender. 
+
+At this point we were very confused and weren't quite sure where to proceed to. Our troubleshooting then had us comparing softflowd, (our NetFlow generation program), to sFlow and the real NetFlow available on Cisco routers. One of the biggest differences we found is that softflowd and sFlow sometimes have trouble collecting packets whereas NetFlow is the most reliable of the three. 
+
+We firmly believe that this is our issue, and that leads us to a few solutions that we've thought of that can help get the project back on track.
+
+##### Acquire NetFlow Compatible Hardware
+If we were able to utilize a switch with NetFlow capabilties
+ 
