@@ -1,3 +1,7 @@
+### Week 7 Reflection
+
+This week we focused on trying to do the analysis of the logs in the ELK Stack, however we ran into some issues. We covered this in our video, but I will explain it here as well. The logs for the DoS attack we not showing up at all. We noticed that in addition we could only see the logs of the packet coming from the kali box nothing coming back to it. Even though the DoSing session would close, it was not visible. We took out the switch because we believe it was going through the router with NetFlow on it. We then did some research and came up with a few ideas as to work arounds or solutions. We hope that this upcoming meeting we have with you will help us decide the best solution.
+
 ### Week 6 Reflection
 
 This week was dedicated to starting the attacks on the vulnerable web server and viewing them on NetFlow. We successfully got the attack to be picked up by NetFlow and we will have to take more time to analyze the packets and the alerts to find the best way to be notified that a DoS attack is in progress.  We will look to continue on with this attack and will possibly move on to other attacks like the MiTM attack if time permits and the alerts are finished with regards to the DoS attack.
