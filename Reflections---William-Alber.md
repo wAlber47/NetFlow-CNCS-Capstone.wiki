@@ -1,3 +1,8 @@
+### Week #7 Reflection (3/6/2021)
+Definitely the worst week for our project, we ran into a lot of hiccups when trying to get the logs up to the ELK Stack. This was the main focus in our video as it caused us a lot of issues. We spent the first weeks looking into the attacks and doing them, which meant we left the last week for the ELK Analysis. This was because we didn't think it would cause issues. 
+
+Overall, all the attacks that we did worked, which is good. But we still have the overarching issue that we need to solve. Moving forward, we scheduled a meeting for this upcoming week where we can hopefully discuss our options and figure out where to go from here. 
+***
 ### Week #6 Reflection (2/27/2021)
 Continued work on testing the attacks, this weeks focus was on the DoS attacks. Everything is going pretty smoothly, the attacks are getting picked up by NetFlow so far. We have to take some time to look through the logs and figure out a way that we could alert on them which may be tricky. Hopefully we have enough time to dive into the MiTM attacks this upcoming week and there are no complications.
 ***
