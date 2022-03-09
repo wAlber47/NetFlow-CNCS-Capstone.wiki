@@ -77,3 +77,7 @@ From initial research, it seems like Packet Tracer has the ability to run and ge
 
 ##### Wireshark Data
 This program also includes the ability to view Data as NetFlow, however we're not sure if it allows us to collect NetFlow or just view data in the Wireshark. After some research we think that we can use Wireshark to generate the NetFlow with some tweaks but we're not sure if that would solve the overarching problem. 
+
+#### Layer 3 Boundary
+- pi on apache - plug in and give separate subnet
+#### pfSense Softflowd
