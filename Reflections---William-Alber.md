@@ -1,3 +1,6 @@
+### Week #8 Reflection (3/13/2021)
+This week went okay, we discussed possible solutions to the issue we had in the last sprint. The solution regarding the Raspberry Pi appeared to work, however we are still having some issues with it not being reliable. Now it is believed that this may be an issue with Softflowd specifically and doesn't have to do entirely with the VM's/Router. Moving forward, we're going to mess around with the Pi and the router configuration to see if we can find a better solution. 
+*** 
 ### Week #7 Reflection (3/6/2021)
 Definitely the worst week for our project, we ran into a lot of hiccups when trying to get the logs up to the ELK Stack. This was the main focus in our video as it caused us a lot of issues. We spent the first weeks looking into the attacks and doing them, which meant we left the last week for the ELK Analysis. This was because we didn't think it would cause issues. 
 
