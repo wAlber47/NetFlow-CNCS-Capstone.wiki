@@ -1,3 +1,7 @@
+### Week 8 Reflection
+
+This week with met with Adam regarding some issues we were having while attempting to capture the malicious packet sessions. After meeting with Adam we had a few ideas to try. We believe now that they may be something up with softflowd itself that may be causing a problem. Our next steps are to try different solution and find what will work best for the purposes of our project.
+
 ### Week 7 Reflection
 
 This week we focused on trying to do the analysis of the logs in the ELK Stack, however we ran into some issues. We covered this in our video, but I will explain it here as well. The logs for the DoS attack we not showing up at all. We noticed that in addition we could only see the logs of the packet coming from the kali box nothing coming back to it. Even though the DoSing session would close, it was not visible. We took out the switch because we believe it was going through the router with NetFlow on it. We then did some research and came up with a few ideas as to work arounds or solutions. We hope that this upcoming meeting we have with you will help us decide the best solution.
