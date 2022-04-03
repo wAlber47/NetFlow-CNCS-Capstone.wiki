@@ -74,4 +74,6 @@ At this point, we want to make sure that our issue isn't stemming from the Softf
 
 ![image](https://user-images.githubusercontent.com/31737046/161445057-6fad3027-a8cc-4310-a1f6-11f8b3d32e59.png)
 
+## Further Steps: 
 
+We will continue to troubleshoot the issues that we are having with the physical devices but as the project end is approaching we need to figure out a way to get this to work. One option we talked about was committing to the packet tracer route and generate flows using that. Or possibly seeing if we can generate the flows in packet tracer and the exporting them to the ELK stack so that our work with the physical devices is not in vain.
