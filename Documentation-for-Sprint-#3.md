@@ -66,11 +66,11 @@ We know the attacks work, so there is no need to provide proof of this.
 ## Troubleshooting #3: Packet Tracer Proof of Concept
 At this point, we want to make sure that our issue isn't stemming from the Softflowd program that we are using on our router. In order to do this, we figured the best way would be to utilize Cisco Packet Tracer as it has NetFlow support on the hardware within it. Initially, our model looked like this and we were able to generate the NetFlow traffic:
 
-Packet Tracer Layout
+**Packet Tracer Layout**
 
 ![image](https://user-images.githubusercontent.com/31737046/161445022-0271c8c7-0cc1-455f-9e3d-c47a33805cdf.png)
 
-NetFlow Data
+**NetFlow Data**
 
 ![image](https://user-images.githubusercontent.com/31737046/161445057-6fad3027-a8cc-4310-a1f6-11f8b3d32e59.png)
 
