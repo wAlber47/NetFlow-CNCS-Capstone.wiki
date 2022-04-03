@@ -1,3 +1,7 @@
+### Week 10 Reflection
+
+This week involved more hardships with the generation of the flows in the ELK stack. We created a simple network environment in packet tracer in the hopes of 
+
 ### Week 9 Reflection 
 
 We went through the solution that Adam suggested with the Pi and ran into some trouble with it. We hoped that this would help us to get the logs to populate. Right now it doesn't seem like that will work so our next plan of action is to put the vulnerable server on a different subnet so the logs have to travel through the router that NetFlow is running on and hopefully they will show up. 
