@@ -1,3 +1,7 @@
+### Week 9 Reflection 
+
+We went through the solution that Adam suggested with the Pi and ran into some trouble with it. We hoped that this would help us to get the logs to populate. Right now it doesn't seem like that will work so our next plan of action is to put the vulnerable server on a different subnet so the logs have to travel through the router that NetFlow is running on and hopefully they will show up. 
+
 ### Week 8 Reflection
 
 This week with met with Adam regarding some issues we were having while attempting to capture the malicious packet sessions. After meeting with Adam we had a few ideas to try. We believe now that they may be something up with softflowd itself that may be causing a problem. Our next steps are to try different solution and find what will work best for the purposes of our project.
