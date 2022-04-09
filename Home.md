@@ -36,8 +36,8 @@
 ***
 ## Sprint #4
 * [Deliverables](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Deliverables-for-Sprint-%234)
-* [Objectives](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Objectives-for-Sprint-%233)
-* [Documentation](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Documentation-for-Sprint-%233)
+* [Objectives](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Objectives-for-Sprint-%234)
+* [Documentation](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Documentation-for-Sprint-%234)
 ##### References
 ##### Overview Video
 ***
