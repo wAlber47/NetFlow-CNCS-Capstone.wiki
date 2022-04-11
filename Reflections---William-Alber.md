@@ -1,6 +1,9 @@
+### Week #11 Reflection
+TODO
+***
 ### Week #10 Reflection
 After hooking it up to a new subnet, there wasn't any other real progress on the troubleshooting. Issue probably stems from the Softflowd program that we are using. Next step to fix will be to utilize a different program on the Ubiquiti router, it has a NetFlow module implemented by default that we will look to explore.
-
+***
 ### Week #9 Reflection (3/27/2022)
 Made progress on the Pi configuration this week, until the SD card that I was using within the Pi stopped working. Not sure why but had to redo that progress and that took up most of the time. As of now, it doesn't seem like just utilizing a Pi will make the malicious activity show up so we plan to hook it up to a new subnet to see if that troubleshoots the issue.
 
