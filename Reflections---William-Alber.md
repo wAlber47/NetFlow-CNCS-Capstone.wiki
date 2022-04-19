@@ -1,3 +1,6 @@
+### Week #12 Reflection
+Spent time working with the implemented NetFlow collector to see if that works better than the Softflowd program that we've been having trouble with. It seems like it can gather more than the the previous program. We have seen online that it also has issues when it comes to dropping random packets, not picking up on large chunks of traffic, or just simply stopping working altogether. But we haven't run into any of that so far when working with it. Just need to send the traffic to the ELK stack and view the data there. 
+
 ### Week #11 Reflection
 TODO
 ***
