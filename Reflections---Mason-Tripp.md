@@ -1,3 +1,6 @@
+### Week 12 Reflection
+We took a turn and starting looking at the implemented NetFlow collector instead of using the Softflowd program that we have been using thus far. This was because of the continuous issues we were running into with it. In the research we conducted there seems to also be some problems with this program as well, perhaps due to it be outdated. However, we have not run into those problems ourselves. Next we just need to be able to view the traffic in the ELK stack.
+
 ### Week 10 Reflection
 
 This week involved more hardships with the generation of the flows in the ELK stack. We created a simple network environment in packet tracer in the hopes of generating that flows necessary for creating alerts and graphics. We hope to meet with Adam and possibly option alternate solutions that we have not explored yet. If so will go about pursuing those, however, we may have to commit to the packet tracer route. This may include us trying to export the logs and send those to the ELK stack or just doing the visualizations and pattern recognition in packet tracer.
