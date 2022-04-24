@@ -2,3 +2,17 @@ In our final sprint, we will attempt to troubleshoot the issues that we continue
 
 ## Ubiquiti NetFlow
 Moving away from Softflowd, we've set up the integrated NetFlow generator on the Ubiquiti Router. Below are the configuration steps that we took to accomplish this. 
+
+### Configuration
+1. SSH into Router and enter configuration mode.
+2. Enter the following commands:
+```
+set system flow-accounting interface <interface>
+set system flow-accounting netflow version 9
+set system flow-accounting netflow sampling-rate 128
+set system flow-accounting netflow server <elk-ip> port <elk-port>
+commit
+save
+exit
+```
+3. 
