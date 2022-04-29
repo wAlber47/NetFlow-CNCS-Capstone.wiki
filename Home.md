@@ -1,4 +1,4 @@
-**Welcome to our Capstone project. The end goal of this project is to utilize NetFlow logs to detect certain malicious activities.**
+**Welcome to our Capstone project. The end goal of this project is to utilize NetFlow logs to detect malicious activities, while exploring different NetFlow service options.**
 ## Project Design Milestone #1
 * [Deliverables](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Deliverables-for-Design-Project-%231)
 * [Objectives](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki/Objectives-for-Design-Project-%231)
