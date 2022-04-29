@@ -1,6 +1,9 @@
+### Week #13 Reflection
+Finishing up the capstone project, spent time working on the final Presentations and getting things in order for that. We also sent traffic up to the ELK Stack since the last reflection and were viewing the data in there. Once the data was there we made some visualizations to help view all the data at a glance. Overall, although things didn't really go according to plan for much of the project, I feel like a lot of learning was accomplished and hopefully I'll be able to use this experience in my post-grad position.
+***
 ### Week #12 Reflection
 Spent time working with the implemented NetFlow collector to see if that works better than the Softflowd program that we've been having trouble with. It seems like it can gather more than the the previous program. We have seen online that it also has issues when it comes to dropping random packets, not picking up on large chunks of traffic, or just simply stopping working altogether. But we haven't run into any of that so far when working with it. Just need to send the traffic to the ELK stack and view the data there. 
-
+***
 ### Week #11 Reflection
 TODO
 ***
